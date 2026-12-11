@@ -1,72 +1,149 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Parth Wakodikar - Generative AI, Backend and Full Stack Engineer. Core technologies: Python, TypeScript, React, Next.js, Node.js, PostgreSQL, and RAG.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 310" width="1000" height="310" role="img" aria-label="Parth Wakodikar - Target Roles: Generative AI, Backend, Full Stack. Most Used Languages: JavaScript, TypeScript, Python, HTML, Java">
   <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0d1117"/>
-      <stop offset="1" stop-color="#161b22"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050807"/>
+      <stop offset="60%" stop-color="#09110d"/>
+      <stop offset="100%" stop-color="#0d1912"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#6C63FF"/>
-      <stop offset="1" stop-color="#00D9FF"/>
+    <linearGradient id="greenAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="50%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#4ade80"/>
     </linearGradient>
+    <radialGradient id="greenGlow" cx="85%" cy="22%" r="45%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.22">
+        <animate attributeName="stop-opacity" values="0.16;0.30;0.16" dur="4s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#14532d" opacity="0.55"/>
+    </pattern>
   </defs>
 
-  <rect width="1200" height="360" fill="url(#background)" rx="12"/>
-  <rect width="1200" height="4" fill="url(#accent)" rx="2"/>
+  <!-- Base card -->
+  <rect width="1000" height="310" rx="18" fill="url(#bg)"/>
+  <rect width="1000" height="310" rx="18" fill="url(#grid)"/>
+  <rect width="1000" height="310" rx="18" fill="url(#greenGlow)"/>
+  <rect x="0.5" y="0.5" width="999" height="309" rx="17.5" fill="none" stroke="#14532d" stroke-opacity="0.7"/>
 
-  <circle cx="80" cy="82" r="7" fill="#3fb950"/>
-  <text x="100" y="89" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#3fb950">
-    Looking for an internship
-  </text>
-  <circle cx="390" cy="82" r="5" fill="#8b949e"/>
-  <text x="406" y="89" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#c9d1d9">
-    Pune, India
-  </text>
+  <!-- Animated top accent bar -->
+  <rect x="48" y="0" width="220" height="4" rx="2" fill="url(#greenAccent)">
+    <animate attributeName="width" values="180;280;180" dur="5s" repeatCount="indefinite"/>
+  </rect>
 
-  <!-- PW monogram -->
-  <g transform="translate(1008 52)">
-    <rect width="128" height="128" rx="28" fill="#161b22" stroke="#30363d" stroke-width="2"/>
-    <rect x="4" y="4" width="120" height="120" rx="24" fill="none" stroke="url(#accent)" stroke-width="3" opacity="0.9"/>
-    <text x="64" y="86" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" letter-spacing="-4" fill="#ffffff">
-      PW
+  <!-- Status & Location pills -->
+  <g transform="translate(48, 34)">
+    <rect width="186" height="28" rx="14" fill="#052e16" stroke="#166534"/>
+    <circle cx="16" cy="14" r="4.5" fill="#4ade80">
+      <animate attributeName="r" values="3.5;5.5;3.5" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0.5;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="28" y="18.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#86efac">
+      Open to Internships
+    </text>
+
+    <rect x="198" y="0" width="112" height="28" rx="14" fill="#0a120e" stroke="#1e2923"/>
+    <text x="254" y="18.5" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#a7f3d0">
+      Pune, India
+    </text>
+
+    <rect x="322" y="0" width="176" height="28" rx="14" fill="#0a120e" stroke="#14532d"/>
+    <text x="410" y="18.5" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#4ade80">
+      43 Repos · OSS Builder
     </text>
   </g>
 
-  <text x="80" y="170" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="#ffffff">
+  <!-- Right Featured Projects card -->
+  <g transform="translate(650, 28)">
+    <rect width="302" height="142" rx="14" fill="#070d0a" stroke="#14532d" stroke-width="1.2"/>
+    <text x="16" y="24" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4" fill="#6ee7b7" opacity="0.85">
+      FEATURED PROJECTS
+    </text>
+
+    <circle cx="20" cy="46" r="3" fill="#4ade80"/>
+    <text x="30" y="50" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#f0fdf4">AgentBrief</text>
+    <text x="106" y="50" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#86efac" opacity="0.8">· AGENTS.md generator</text>
+
+    <circle cx="20" cy="71" r="3" fill="#4ade80"/>
+    <text x="30" y="75" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#f0fdf4">Tandem</text>
+    <text x="88" y="75" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#86efac" opacity="0.8">· Full-stack ops workspace</text>
+
+    <circle cx="20" cy="96" r="3" fill="#4ade80"/>
+    <text x="30" y="100" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#f0fdf4">EduFlow</text>
+    <text x="90" y="100" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#86efac" opacity="0.8">· Student productivity (8★)</text>
+
+    <circle cx="20" cy="121" r="3" fill="#4ade80"/>
+    <text x="30" y="125" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#f0fdf4">Chatwithdocs</text>
+    <text x="122" y="125" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#86efac" opacity="0.8">· RAG PDF chat (2★)</text>
+  </g>
+
+  <!-- Name & Target Roles -->
+  <text x="48" y="122" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-1" fill="#f0fdf4">
     Parth Wakodikar
   </text>
-  <text x="82" y="220" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#9db4ff">
+  <text x="50" y="156" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#4ade80">
     Generative AI · Backend · Full Stack
   </text>
 
-  <text x="82" y="253" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#8b949e">
-    CORE TECH
+  <!-- Divider -->
+  <line x1="48" y1="186" x2="952" y2="186" stroke="#14532d" stroke-opacity="0.7"/>
+
+  <!-- Most Used Languages -->
+  <text x="48" y="214" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#6ee7b7" opacity="0.75">
+    MOST USED LANGUAGES
   </text>
 
-  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#c9d1d9">
-    <rect x="82" y="266" width="88" height="38" rx="10" fill="#161b22" stroke="#30363d"/>
-    <text x="126" y="290" text-anchor="middle">Python</text>
-
-    <rect x="182" y="266" width="108" height="38" rx="10" fill="#161b22" stroke="#30363d"/>
-    <text x="236" y="290" text-anchor="middle">TypeScript</text>
-
-    <rect x="302" y="266" width="78" height="38" rx="10" fill="#161b22" stroke="#30363d"/>
-    <text x="341" y="290" text-anchor="middle">React</text>
-
-    <rect x="392" y="266" width="90" height="38" rx="10" fill="#161b22" stroke="#30363d"/>
-    <text x="437" y="290" text-anchor="middle">Next.js</text>
-
-    <rect x="494" y="266" width="90" height="38" rx="10" fill="#161b22" stroke="#30363d"/>
-    <text x="539" y="290" text-anchor="middle">Node.js</text>
-
-    <rect x="596" y="266" width="120" height="38" rx="10" fill="#161b22" stroke="#30363d"/>
-    <text x="656" y="290" text-anchor="middle">PostgreSQL</text>
-
-    <rect x="728" y="266" width="66" height="38" rx="10" fill="#161b22" stroke="#30363d"/>
-    <text x="761" y="290" text-anchor="middle">RAG</text>
+  <!-- Language proportion bar -->
+  <g transform="translate(48, 224)">
+    <rect x="0" y="0" width="440" height="5" rx="2.5" fill="#0f1f16"/>
+    <rect x="0" y="0" width="260" height="5" rx="2.5" fill="#f1e05a"/>
+    <rect x="263" y="0" width="90" height="5" rx="2" fill="#3178c6"/>
+    <rect x="356" y="0" width="45" height="5" rx="2" fill="#3572A5"/>
+    <rect x="404" y="0" width="22" height="5" rx="2" fill="#e34c26"/>
+    <rect x="429" y="0" width="11" height="5" rx="2" fill="#b07219"/>
   </g>
 
-  <line x1="82" y1="326" x2="1118" y2="326" stroke="#30363d"/>
-  <text x="600" y="350" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-style="italic" fill="#8b949e">
-    "Build quietly. Ship boldly. Keep learning."
-  </text>
+  <!-- Language pills -->
+  <g transform="translate(48, 240)" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#ecfdf5">
+    <rect x="0" y="0" width="88" height="28" rx="7" fill="#09110d" stroke="#14532d"/>
+    <circle cx="13" cy="14" r="3.5" fill="#f1e05a"/>
+    <text x="23" y="18">JavaScript</text>
+
+    <rect x="96" y="0" width="88" height="28" rx="7" fill="#09110d" stroke="#14532d"/>
+    <circle cx="109" cy="14" r="3.5" fill="#3178c6"/>
+    <text x="119" y="18">TypeScript</text>
+
+    <rect x="192" y="0" width="72" height="28" rx="7" fill="#09110d" stroke="#14532d"/>
+    <circle cx="205" cy="14" r="3.5" fill="#3572A5"/>
+    <text x="215" y="18">Python</text>
+
+    <rect x="272" y="0" width="64" height="28" rx="7" fill="#09110d" stroke="#14532d"/>
+    <circle cx="285" cy="14" r="3.5" fill="#e34c26"/>
+    <text x="295" y="18">HTML</text>
+
+    <rect x="344" y="0" width="60" height="28" rx="7" fill="#09110d" stroke="#14532d"/>
+    <circle cx="357" cy="14" r="3.5" fill="#b07219"/>
+    <text x="367" y="18">Java</text>
+  </g>
+
+  <!-- Bottom-right Animated Code Snippet card -->
+  <g transform="translate(566, 202)">
+    <rect width="386" height="78" rx="12" fill="#070d0a" stroke="#14532d" stroke-width="1.2"/>
+    <circle cx="16" cy="15" r="3" fill="#22c55e" opacity="0.9"/>
+    <circle cx="27" cy="15" r="3" fill="#166534"/>
+    <circle cx="38" cy="15" r="3" fill="#14532d"/>
+    <text x="52" y="19" font-family="Consolas, 'Courier New', monospace" font-size="10.5" fill="#6ee7b7" opacity="0.75">
+      parth.ts
+    </text>
+    <text x="16" y="40" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#86efac">
+      const focus = ["AI", "Backend", "FullStack"];
+    </text>
+    <text x="16" y="60" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#4ade80">
+      while (learning) ship();
+    </text>
+    <rect x="188" y="50" width="7" height="12" fill="#4ade80">
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
 </svg>
